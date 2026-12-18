@@ -13,7 +13,6 @@ The **Aspose.Cells.GridJs**  namespace encapsulates all classes of GridJs, provi
 ### Classes
 | Class | Description |
 | :- | :- |
-| [`CoWorkUserProvider`](/cells/python-net/aspose.cellsgridjs/coworkuserprovider) | Represents the user provider inerface in collabration mode.only available in java version now, will be available in .net/python version in future.<br/>Customer application can implement this interface to provide the user information. |
 | [`Config`](/cells/python-net/aspose.cellsgridjs/config) | Represents all the static settings for GridJs |
 | [`DefaultGridJsJsonCache`](/cells/python-net/aspose.cellsgridjs/defaultgridjsjsoncache) | Default JSON cache implementation with two levels: an in-memory L1 cache with LRU eviction and TTL,<br/>and an optional on-disk L2 cache with gzip storage, TTL, and a size budget. |
 | [`GridAbstractCalculationEngine`](/cells/python-net/aspose.cellsgridjs/gridabstractcalculationengine) | Represents user's custom calculation engine to extend the default calculation engine of Aspose.Cells. |
@@ -52,8 +51,6 @@ The **Aspose.Cells.GridJs**  namespace encapsulates all classes of GridJs, provi
 ### Enumerations
 | Enumeration | Description |
 | :- | :- |
-| [`CoWorkOperationType`](/cells/python-net/aspose.cellsgridjs/coworkoperationtype) | Represents the action operation type in collabration mode.only available in java version now, will be available in .net/python version in future. |
-| [`CoWorkUserPermission`](/cells/python-net/aspose.cellsgridjs/coworkuserpermission) | represent the user permission  in collaboration mode.only available in java version now, will be available in .net/python version in future. |
 | [`DefaultEditLanguage`](/cells/python-net/aspose.cellsgridjs/defaulteditlanguage) | Represents the default edit language. |
 | [`EmfRenderSetting`](/cells/python-net/aspose.cellsgridjs/emfrendersetting) | Setting for rendering Emf metafile. |
 | [`GridExceptionType`](/cells/python-net/aspose.cellsgridjs/gridexceptiontype) | Represents custom exception code for GridJs. |
