@@ -10,7 +10,8 @@ is_root: false
 
 ## \_\_init\_\_(self, options) {#aspose.cellsgridjs.GridJsOptions}
 
-The default constructor for GridJsService
+The constructor for GridJsService for hosts that build the options object themselves
+(the browser WASM host, and any non-DI server setup).
 
 
 
@@ -23,7 +24,7 @@ def __init__(self, options):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| options | aspose.cellsgridjs.GridJsOptions |  |
+| options | aspose.cellsgridjs.GridJsOptions | The GridJs configuration options. |
 
 
 

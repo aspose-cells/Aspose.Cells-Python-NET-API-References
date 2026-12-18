@@ -3,7 +3,7 @@ title: GridLoadFormat enumeration
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 260
+weight: 420
 url: /aspose.cellsgridjs/gridloadformat/
 is_root: false
 ---

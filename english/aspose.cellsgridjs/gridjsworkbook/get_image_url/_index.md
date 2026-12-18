@@ -3,7 +3,7 @@ title: get_image_url method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 80
+weight: 140
 url: /aspose.cellsgridjs/gridjsworkbook/get_image_url/
 is_root: false
 ---
@@ -16,7 +16,7 @@ Gets the image URL.
 ### Returns 
 
 
-
+The URL of the image.
 
 
 ```python

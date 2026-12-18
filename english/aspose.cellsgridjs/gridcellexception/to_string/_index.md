@@ -16,7 +16,7 @@ Creates and returns a string representation of the current exception.
 ### Returns 
 
 
-
+A string representation of the current exception.
 
 
 ```python

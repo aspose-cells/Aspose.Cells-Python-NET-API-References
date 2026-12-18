@@ -3,7 +3,7 @@ title: PrintingPageType enumeration
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 330
+weight: 500
 url: /aspose.cellsgridjs/printingpagetype/
 is_root: false
 ---

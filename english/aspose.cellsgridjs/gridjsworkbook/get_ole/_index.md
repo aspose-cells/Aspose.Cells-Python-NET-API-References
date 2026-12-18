@@ -3,7 +3,7 @@ title: get_ole method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 100
+weight: 160
 url: /aspose.cellsgridjs/gridjsworkbook/get_ole/
 is_root: false
 ---

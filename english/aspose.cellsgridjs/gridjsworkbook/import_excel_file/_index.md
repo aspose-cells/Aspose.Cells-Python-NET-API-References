@@ -3,7 +3,7 @@ title: import_excel_file method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 120
+weight: 200
 url: /aspose.cellsgridjs/gridjsworkbook/import_excel_file/
 is_root: false
 ---

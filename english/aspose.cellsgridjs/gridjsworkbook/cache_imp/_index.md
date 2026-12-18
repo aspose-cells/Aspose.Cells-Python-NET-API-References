@@ -3,7 +3,7 @@ title: cache_imp property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 290
+weight: 420
 url: /aspose.cellsgridjs/gridjsworkbook/cache_imp/
 is_root: false
 ---

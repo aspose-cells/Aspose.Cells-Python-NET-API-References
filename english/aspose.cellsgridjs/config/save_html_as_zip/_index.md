@@ -3,7 +3,7 @@ title: save_html_as_zip property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 250
+weight: 300
 url: /aspose.cellsgridjs/config/save_html_as_zip/
 is_root: false
 ---

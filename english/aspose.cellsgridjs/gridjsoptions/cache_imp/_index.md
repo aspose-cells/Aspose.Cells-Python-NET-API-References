@@ -3,7 +3,7 @@ title: cache_imp property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 60
+weight: 70
 url: /aspose.cellsgridjs/gridjsoptions/cache_imp/
 is_root: false
 ---
@@ -12,6 +12,7 @@ is_root: false
 
 
 Custom  implemention for cache storage,If you want to store cache in stream way ,you  need to set and implement it.
+A WebAssembly host (IsWasm = true) must set it, because there is no local disk for the default file cache.
 ### Definition:
 ```python
 f cache_imp 

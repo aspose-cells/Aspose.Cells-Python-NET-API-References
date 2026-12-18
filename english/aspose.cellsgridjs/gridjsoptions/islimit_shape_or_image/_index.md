@@ -3,7 +3,7 @@ title: islimit_shape_or_image property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 140
+weight: 170
 url: /aspose.cellsgridjs/gridjsoptions/islimit_shape_or_image/
 is_root: false
 ---

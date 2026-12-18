@@ -3,7 +3,7 @@ title: PdfCustomPropertiesExport enumeration
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 300
+weight: 470
 url: /aspose.cellsgridjs/pdfcustompropertiesexport/
 is_root: false
 ---

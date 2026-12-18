@@ -3,7 +3,7 @@ title: GridUpdateMonitor class
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 130
+weight: 140
 url: /aspose.cellsgridjs/gridupdatemonitor/
 is_root: false
 ---

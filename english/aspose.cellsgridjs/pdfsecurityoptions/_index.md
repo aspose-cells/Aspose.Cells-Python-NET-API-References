@@ -3,7 +3,7 @@ title: PdfSecurityOptions class
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 190
+weight: 250
 url: /aspose.cellsgridjs/pdfsecurityoptions/
 is_root: false
 ---

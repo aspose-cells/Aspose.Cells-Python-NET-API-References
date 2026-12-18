@@ -3,7 +3,7 @@ title: max_shape_or_image_width_or_height property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 200
+weight: 240
 url: /aspose.cellsgridjs/config/max_shape_or_image_width_or_height/
 is_root: false
 ---

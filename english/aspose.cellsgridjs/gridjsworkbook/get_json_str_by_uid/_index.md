@@ -3,7 +3,7 @@ title: get_json_str_by_uid method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 90
+weight: 150
 url: /aspose.cellsgridjs/gridjsworkbook/get_json_str_by_uid/
 is_root: false
 ---

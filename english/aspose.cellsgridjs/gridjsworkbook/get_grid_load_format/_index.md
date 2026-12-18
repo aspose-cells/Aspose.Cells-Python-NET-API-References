@@ -3,7 +3,7 @@ title: get_grid_load_format method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 60
+weight: 120
 url: /aspose.cellsgridjs/gridjsworkbook/get_grid_load_format/
 is_root: false
 ---
@@ -16,7 +16,7 @@ Gets the load format by file extension
 ### Returns 
 
 
-
+The load format that corresponds to the given file extension; [`GridLoadFormat.UNKNOWN`](/cells/python-net/aspose.cellsgridjs/gridloadformat#UNKNOWN) if the extension is not recognized.
 
 
 ```python

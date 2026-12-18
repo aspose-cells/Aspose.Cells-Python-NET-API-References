@@ -3,7 +3,7 @@ title: get_file_url method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 20
+weight: 30
 url: /aspose.cellsgridjs/gridcacheforstream/get_file_url/
 is_root: false
 ---

@@ -3,7 +3,7 @@ title: ignore_empty_content property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 130
+weight: 150
 url: /aspose.cellsgridjs/config/ignore_empty_content/
 is_root: false
 ---
@@ -13,7 +13,7 @@ is_root: false
 
 Gets/Sets whether to show  the max range which includes data ,style, merged cells and shapes.
 if the last row or column contains cells with  no value and formula but has custom style 
-then we will not show this row/column when this vlaue is true。
+then we will not show this row/column when this value is true.
 the default value is true .
 ### Definition:
 ```python

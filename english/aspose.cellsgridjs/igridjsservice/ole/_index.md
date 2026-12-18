@@ -3,7 +3,7 @@ title: ole method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 140
+weight: 170
 url: /aspose.cellsgridjs/igridjsservice/ole/
 is_root: false
 ---

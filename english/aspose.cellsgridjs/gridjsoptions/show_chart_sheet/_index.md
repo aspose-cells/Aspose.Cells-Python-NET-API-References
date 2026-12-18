@@ -3,7 +3,7 @@ title: show_chart_sheet property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 250
+weight: 300
 url: /aspose.cellsgridjs/gridjsoptions/show_chart_sheet/
 is_root: false
 ---

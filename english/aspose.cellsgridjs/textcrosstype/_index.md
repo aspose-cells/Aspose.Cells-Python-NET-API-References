@@ -3,7 +3,7 @@ title: TextCrossType enumeration
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 340
+weight: 510
 url: /aspose.cellsgridjs/textcrosstype/
 is_root: false
 ---

@@ -3,7 +3,7 @@ title: set_image_url_base method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 250
+weight: 350
 url: /aspose.cellsgridjs/gridjsworkbook/set_image_url_base/
 is_root: false
 ---

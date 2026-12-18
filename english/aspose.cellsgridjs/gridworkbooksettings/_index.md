@@ -3,7 +3,7 @@ title: GridWorkbookSettings class
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 140
+weight: 160
 url: /aspose.cellsgridjs/gridworkbooksettings/
 is_root: false
 ---

@@ -3,7 +3,7 @@ title: PdfCompressionCore enumeration
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 290
+weight: 460
 url: /aspose.cellsgridjs/pdfcompressioncore/
 is_root: false
 ---

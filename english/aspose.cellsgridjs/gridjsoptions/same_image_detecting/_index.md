@@ -3,7 +3,7 @@ title: same_image_detecting property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 230
+weight: 280
 url: /aspose.cellsgridjs/gridjsoptions/same_image_detecting/
 is_root: false
 ---

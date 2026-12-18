@@ -3,7 +3,7 @@ title: GridlineType enumeration
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 270
+weight: 440
 url: /aspose.cellsgridjs/gridlinetype/
 is_root: false
 ---

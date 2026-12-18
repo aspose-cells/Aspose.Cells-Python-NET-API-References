@@ -3,7 +3,7 @@ title: GridAbstractCalculationEngine class
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 30
+weight: 40
 url: /aspose.cellsgridjs/gridabstractcalculationengine/
 is_root: false
 ---

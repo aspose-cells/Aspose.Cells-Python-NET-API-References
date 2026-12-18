@@ -3,7 +3,7 @@ title: copy_image method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 50
+weight: 80
 url: /aspose.cellsgridjs/gridjsservice/copy_image/
 is_root: false
 ---

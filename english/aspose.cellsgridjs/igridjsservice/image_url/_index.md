@@ -3,7 +3,7 @@ title: image_url method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 110
+weight: 140
 url: /aspose.cellsgridjs/igridjsservice/image_url/
 is_root: false
 ---

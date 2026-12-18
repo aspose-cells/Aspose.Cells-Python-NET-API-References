@@ -3,7 +3,7 @@ title: GridReferredArea class
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 120
+weight: 130
 url: /aspose.cellsgridjs/gridreferredarea/
 is_root: false
 ---

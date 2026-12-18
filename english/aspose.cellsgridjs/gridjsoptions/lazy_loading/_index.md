@@ -3,7 +3,7 @@ title: lazy_loading property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 150
+weight: 190
 url: /aspose.cellsgridjs/gridjsoptions/lazy_loading/
 is_root: false
 ---

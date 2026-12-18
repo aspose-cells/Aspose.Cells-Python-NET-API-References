@@ -3,7 +3,7 @@ title: copy_image_or_shape method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 30
+weight: 60
 url: /aspose.cellsgridjs/gridjsworkbook/copy_image_or_shape/
 is_root: false
 ---

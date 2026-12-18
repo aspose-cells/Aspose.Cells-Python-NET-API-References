@@ -3,7 +3,7 @@ title: PdfCompliance enumeration
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 280
+weight: 450
 url: /aspose.cellsgridjs/pdfcompliance/
 is_root: false
 ---

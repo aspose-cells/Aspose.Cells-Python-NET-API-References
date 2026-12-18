@@ -3,7 +3,7 @@ title: load method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 130
+weight: 160
 url: /aspose.cellsgridjs/igridjsservice/load/
 is_root: false
 ---

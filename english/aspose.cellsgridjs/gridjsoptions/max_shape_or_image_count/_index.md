@@ -3,7 +3,7 @@ title: max_shape_or_image_count property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 180
+weight: 220
 url: /aspose.cellsgridjs/gridjsoptions/max_shape_or_image_count/
 is_root: false
 ---

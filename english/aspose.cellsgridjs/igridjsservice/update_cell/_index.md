@@ -3,7 +3,7 @@ title: update_cell method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 150
+weight: 250
 url: /aspose.cellsgridjs/igridjsservice/update_cell/
 is_root: false
 ---

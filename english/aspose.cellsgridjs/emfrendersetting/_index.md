@@ -3,7 +3,7 @@ title: EmfRenderSetting enumeration
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 240
+weight: 380
 url: /aspose.cellsgridjs/emfrendersetting/
 is_root: false
 ---

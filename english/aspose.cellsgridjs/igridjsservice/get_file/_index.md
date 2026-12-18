@@ -3,7 +3,7 @@ title: get_file method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 90
+weight: 110
 url: /aspose.cellsgridjs/igridjsservice/get_file/
 is_root: false
 ---

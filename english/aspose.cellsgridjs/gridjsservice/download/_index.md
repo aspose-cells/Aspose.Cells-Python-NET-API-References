@@ -3,7 +3,7 @@ title: download method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 80
+weight: 120
 url: /aspose.cellsgridjs/gridjsservice/download/
 is_root: false
 ---

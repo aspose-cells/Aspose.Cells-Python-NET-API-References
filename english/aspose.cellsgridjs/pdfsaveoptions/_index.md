@@ -3,7 +3,7 @@ title: PdfSaveOptions class
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 180
+weight: 240
 url: /aspose.cellsgridjs/pdfsaveoptions/
 is_root: false
 ---

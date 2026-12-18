@@ -3,7 +3,7 @@ title: skip_invisible_shapes property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 260
+weight: 310
 url: /aspose.cellsgridjs/gridjsoptions/skip_invisible_shapes/
 is_root: false
 ---

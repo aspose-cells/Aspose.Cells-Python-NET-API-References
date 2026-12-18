@@ -3,7 +3,7 @@ title: detail_stream_json method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 60
+weight: 80
 url: /aspose.cellsgridjs/igridjsservice/detail_stream_json/
 is_root: false
 ---

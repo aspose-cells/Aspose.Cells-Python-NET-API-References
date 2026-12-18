@@ -3,7 +3,7 @@ title: font_folders property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 110
+weight: 130
 url: /aspose.cellsgridjs/gridjsoptions/font_folders/
 is_root: false
 ---

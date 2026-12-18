@@ -3,7 +3,7 @@ title: is_existed method
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 30
+weight: 40
 url: /aspose.cellsgridjs/gridcacheforstream/is_existed/
 is_root: false
 ---

@@ -3,7 +3,7 @@ title: GridCalculationData class
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 50
+weight: 60
 url: /aspose.cellsgridjs/gridcalculationdata/
 is_root: false
 ---

@@ -3,7 +3,7 @@ title: empty_sheet_max_col property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 100
+weight: 110
 url: /aspose.cellsgridjs/config/empty_sheet_max_col/
 is_root: false
 ---

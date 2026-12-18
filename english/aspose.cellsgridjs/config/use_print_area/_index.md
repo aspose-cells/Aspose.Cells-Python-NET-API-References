@@ -3,7 +3,7 @@ title: use_print_area property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 280
+weight: 340
 url: /aspose.cellsgridjs/config/use_print_area/
 is_root: false
 ---

@@ -3,7 +3,7 @@ title: is_collaborative property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 130
+weight: 150
 url: /aspose.cellsgridjs/gridjsoptions/is_collaborative/
 is_root: false
 ---

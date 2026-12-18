@@ -16,7 +16,7 @@ Check wether workbook instance is in memory cache .this method is apply for Coll
 ### Returns 
 
 
-
+`true` if the workbook instance is present in the in-memory cache; otherwise, `false`.
 
 
 ```python
@@ -28,7 +28,7 @@ def check_in_cache_for_collaborative(self, uid):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| uid | System.String |  |
+| uid | System.String | The unique id for the file cache. |
 
 
 

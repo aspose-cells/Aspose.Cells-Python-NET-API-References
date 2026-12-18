@@ -3,7 +3,7 @@ title: custom_pdf_save_options property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 70
+weight: 80
 url: /aspose.cellsgridjs/gridjsoptions/custom_pdf_save_options/
 is_root: false
 ---

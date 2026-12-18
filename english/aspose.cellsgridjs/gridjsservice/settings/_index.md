@@ -3,7 +3,7 @@ title: settings property
 second_title: Aspose.Cells.GridJs for Python via .NET API References
 description: 
 type: docs
-weight: 170
+weight: 300
 url: /aspose.cellsgridjs/gridjsservice/settings/
 is_root: false
 ---
